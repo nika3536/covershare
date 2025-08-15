@@ -1,0 +1,31 @@
+{
+  "cover": {
+    "companyName": {
+      "en": "Your Company Name",
+      "th": "ชื่อบริษัทของคุณ"
+    },
+    "overview": {
+      "en": "Brief overview of your company goes here.",
+      "th": "ภาพรวมบริษัทของคุณอยู่ที่นี่"
+    },
+    "logo": "logo/88sys.PNG"
+  },
+  "categories": [
+    {
+      "name": "Slot",
+      "columns": ["Index", "Logo", "Brand", "Share"],
+      "items": [
+        { "index": 1, "logo": "logo/slot/pg.png", "brand": "PG Slot", "share": "25%" },
+        { "index": 2, "logo": "logo/logo2.png", "brand": "Brand A2", "share": "15%" }
+      ]
+    },
+    {
+      "name": "Casino",
+      "columns": ["Index", "Logo", "Brand", "Share"],
+      "items": [
+        { "index": 1, "logo": "logo/logo3.png", "brand": "Brand B1", "share": "30%" },
+        { "index": 2, "logo": "logo/logo4.png", "brand": "Brand B2", "share": "10%" }
+      ]
+    }
+  ]
+}
